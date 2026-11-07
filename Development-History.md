@@ -70,6 +70,7 @@
 <p><i>Many years later...</i></p><!--references "Many years later" from "UNDERTALE"-->
 <br>
 <p>On June 14, 2026, I was hit by a lightning bolt. A lightning bolt of knowledge. A lightning bolt of self-awareness. I realized that I had committed a heinous, heinous crime. I had thrown a year's worth of new content right in the trash. How could I? How could I give such an unfulfilling ending to a project I had put so much effort into? It didn't make sense to not keep going. Somehow, Dumpgame returned.</p><!--"Somehow, Dumpgame returned" inspired from "Somehow, Palpatine returned" from "Star Wars: The Rise of Skywalker" (2019)-->
+<p>On the same day, I created Dumpgame's GitHub repository, dusted off the old .yyp file I had saved on Google Drive and got right back into the mess of terrible code and disorganized assets. For once, my plan wasn't to remake anything, but just to finish what I had started. That was the beginning of Dumpgame's "5th generation".</p>
 <p>[...]</p>
 <br>
 <p>... Hm? How do I feel about my creation? Well...</p><!--"How do I feel about my creation?" inspired by "HOW DO YOU FEEL ABOUT YOUR CREATION?" from "DELTARUNE: Chapter 1"-->

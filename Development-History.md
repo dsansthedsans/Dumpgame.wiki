@@ -1,5 +1,5 @@
-<p>Long ago, on November 14, 2021, I opened GameMaker for the first time, created a new project with a name I made up on the spot, and started the three-year long development of <b>"dump game"</b> <i>(as in "dumpster video game")</i>. I had never made a game before, had no programming knowledge whatsoever and hadn't planned literally anything. I wanted to make an UNDERTALE fan game that had <b>me and my friends as either bosses or minibosses</b>, and that took place in <b>Dumpster Friends</b>, our Discord server.</p><!--references "Long ago, two races ruled over Earth" from "UNDERTALE"-->
-<p>I was 11 years old at the time.</p>
+<p>Long ago, on November 14, 2021, I opened GameMaker for the first time, created a new project with a name I made up on the spot, and started the three-year long development of <b>"dump game"</b> <i>(as in "dumpster video game")</i>. I had never made a game before, had no programming knowledge whatsoever and hadn't planned literally anything.</p><!--references "Long ago, two races ruled over Earth" from "UNDERTALE"-->
+<p>I wanted to make an UNDERTALE fan game that had <b>me and my friends as either bosses or minibosses</b>, and that took place in <b>Dumpster Friends</b>, our Discord server. I was 11 years old at the time.</p>
 <br>
 <p align="center">
   <img src="https://github.com/dsansthedsans/Dumpgame/blob/378bc38a8e867634e7945501ff92e51ce288402c/README-ASSETS/GEN1-PLACEHOLDER.png" height="355" alt="Image of Dumpgame in early development">
@@ -76,6 +76,8 @@
 <p>On the same day, I created Dumpgame's GitHub repository, dusted off the old .yyp file I had saved on Google Drive and got right back into the mess of terrible code and disorganized assets. For once, my plan wasn't to remake anything, but just to finish what I had started. That was the beginning of Dumpgame's <b>"5th generation"</b>.</p>
 <p>[...]</p>
 <br>
+<h1>6th Generation</h1>
+<p>[...]</p>
 <p>... Hm? How do I feel about my creation? Well...</p><!--"How do I feel about my creation?" inspired by "HOW DO YOU FEEL ABOUT YOUR CREATION?" from "DELTARUNE: Chapter 1"-->
 <p>Dumpgame is just another random UNDERTALE fan game. There's nothing special about it. I think the gameplay itself is okay, it's not monologue after monologue, but the story makes absolutely no sense. Wow, a Discord server magically became a real place on a parallel universe. How exciting. To this day I still don't have an excuse for why that happens.</p>
 <p>Something I think I've failed with Dumpgame is that there isn't a profound meaning to the story. It's just a guy who goes to Wonderland and fights some slimes. But, you know, I started making this game when I was 11 years old. I don't think I could've come up with an interesting story anyway.</p>

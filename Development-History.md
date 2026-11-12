@@ -6,7 +6,7 @@
   <img src="https://github.com/dsansthedsans/Dumpgame/blob/378bc38a8e867634e7945501ff92e51ce288402c/README-ASSETS/GEN1-PLACEHOLDER.png" height="355" alt="Image of Dumpgame in early development">
 </p>
 <br>
-<p>Between November 2021 and February 2022, the development of Dumpgame went through what we could call its "1st generation". At this point, the game was ugly, stiff and it barely worked.</p>
+<p>Between November 2021 and February 2022, the development of Dumpgame went through what we could call its "1st generation". At the time, the game was ugly, stiff and it barely worked.</p>
 <br>
 <p align="center">
   <img src="https://github.com/dsansthedsans/Dumpgame/blob/378bc38a8e867634e7945501ff92e51ce288402c/README-ASSETS/GEN1-MENU-HOME.gif" height="295" alt="Video of Dumpgame in early development showing the main menu">
@@ -20,7 +20,8 @@
   <img src="https://github.com/dsansthedsans/Dumpgame/blob/378bc38a8e867634e7945501ff92e51ce288402c/README-ASSETS/GEN1-BATTLE-MEE6.gif" height="295" alt="Video of Dumpgame in early development showing MEE6's training battle">
 </p>
 <br>
-<p>The "2nd generation" of Dumpgame's development began around late February 2022 and lasted up until late May of the same year. [...]</p>
+<p>The "2nd generation" of Dumpgame's development began around late February 2022 and lasted up until late May of the same year. At the time, I wasn't even TRYING to make Dumpgame somewhat original. The gameplay was identical, the art was copied and the story was almost the same. Dumpgame was, basically, a low-budget Discord-themed Brazilian UNDERTALE ripoff.</p>
+<h6><i>... Did that ever change...?</i></h6>
 <br>
 <p align="center">
   <img src="https://github.com/dsansthedsans/Dumpgame/blob/378bc38a8e867634e7945501ff92e51ce288402c/README-ASSETS/GEN2-MENU-HOME.gif" height="295" alt="Video of Dumpgame in early development showing the main menu">
